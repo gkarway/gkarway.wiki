@@ -8,7 +8,7 @@
 <br />[Check 4](Data Quality Across Site 1, 2, 3, and 4)</details>
 
 <details> <summary>[Feature Engineering](Model Features Engineerings) </summary>
-[Train and Test Split](Splitting Dataset)
+[Train and Test Split](https://github.com/gkarway/gkarway/wiki/Splitting-Dataset)
 <br />[Coding Term Frequency](Term Frequency Coding)
 <br />[Coding Term Binary](Term Binary Coding)
 <br />[Coding TF_IDF](Term Frequency Document Inverse Frequency Coding)
