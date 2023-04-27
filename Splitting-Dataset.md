@@ -65,10 +65,11 @@ par(image_separator)
 cat("Creating summary statistics for binary fields\n")
 binary_var_in_dataset <- train_data %>%
   select(all_of(factor_vars_list))
-  ```
+ ```
 ```
   train_binary_col_summary <- sapply(binary_var_in_dataset, table)
   train_binary_col_summary <- cbind(variable = row.names(train_binary_col_summary), train_binary_col_summary)
+```
 ```
   cat("Creating summary statistics for numeric fields\n")
 numeric_var_in_dataset <- train_data %>%
@@ -76,6 +77,7 @@ numeric_var_in_dataset <- train_data %>%
 numeric_var_in_dataset <- numeric_var_in_dataset %>%
   select(-encounter_id)
 ```
+
 ```
 train_numeric_col_summary <- sapply(numeric_var_in_dataset, summary, digits=2)
 train_numeric_col_summary <- cbind(variable = row.names(train_numeric_col_summary), train_numeric_col_summary)
@@ -88,6 +90,7 @@ d.selected_predictors$outcome01[d.selected_predictors$outcome01 == 1] <- "Yes"
 d.selected_predictors$outcome01[d.selected_predictors$outcome01 == 0] <- "No"
 d.selected_predictors$outcome01 <- as.factor(d.selected_predictors$outcome01)
 ```
+
 ```
 cat("Splitting dataset into Train and Test set...\n")
 set.seed(1300)
@@ -96,6 +99,7 @@ split_sample <- createDataPartition(d.selected_predictors$outcome01, p = 0.6, li
 aki_train_set <- d.selected_predictors[split_sample, ]
 aki_test_set <- d.selected_predictors[-split_sample, ]
 ```
+
 ```
 cat("Creating table of Yes and No outcome...\n")
 set.seed(1300)
