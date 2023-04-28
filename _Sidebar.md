@@ -2,7 +2,7 @@
 
 [Spliting Dataset](Splitting-Dataset)
 
-[Model Checklist](Checklist For Quality Check)
+[Model Checklist](Checklist-For-Quality-Check)
 
 <details> <summary>[Completed Projects](Summary of Completed Projects) </summary>
 [Quality Check](Data Quality Checking at Site 1)
