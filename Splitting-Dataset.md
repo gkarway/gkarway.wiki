@@ -1,6 +1,6 @@
 # Cleaning Dataset
 ```
-cat("Cleaning the programig enviornment\n")
+cat("Cleaning the programming environment\n")
 rm(list=ls(all=TRUE))
 ```
 ```
@@ -39,7 +39,7 @@ hist(col_with_missing)
 ```
 cat("Creating new dataframe containing no missing values\n")
 # Commented the following because no missing values exists in our dataset.
-#row_with_missing_value <- loyola_aki_op_d  %>%
+#row_with_missing_value <- data  %>%
 # na.omit()
 ```
 ```
@@ -96,14 +96,14 @@ cat("Splitting dataset into Train and Test set...\n")
 set.seed(1300)
 split_sample <- createDataPartition(d.selected_predictors$outcome01, p = 0.6, list = FALSE)
 #define training and testing dataset  
-aki_train_set <- d.selected_predictors[split_sample, ]
-aki_test_set <- d.selected_predictors[-split_sample, ]
+train_set <- d.selected_predictors[split_sample, ]
+test_set <- d.selected_predictors[-split_sample, ]
 ```
 
 ```
 cat("Creating table of Yes and No outcome...\n")
 set.seed(1300)
 data.frame(table(d.selected_predictors $outcome01)) 
-data.frame(table(d.train$outcome01)) 
-data.frame(table(d.test$outcome01)) 
+data.frame(table(train_set$outcome01)) 
+data.frame(table(test_set$outcome01)) 
 ```
